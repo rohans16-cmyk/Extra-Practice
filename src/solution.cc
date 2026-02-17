@@ -46,5 +46,5 @@ std::vector<int> RotateChunks(const std::vector<int>& vect,
     }
   }
 
-  return rotated_chunks;
+  return arotated_chunks;
 }
